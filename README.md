@@ -14,7 +14,7 @@ and nobody else needs it installed.
 
 ## Install
 
-**With a mod manager.** Install through [r2modman](https://r2modman.com/) or Thunderstore Mod Manager and launch
+**With a mod manager.** Install through [r2modman](https://github.com/ebkr/r2modmanPlus/releases) or Thunderstore Mod Manager and launch
 the game from the manager. BepInEx is pulled in as a dependency, so there is nothing else to set up.
 
 **By hand.** Install
